@@ -1,0 +1,10 @@
+.class public interface abstract Lcom/google/android/datatransport/runtime/backends/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;)Lcom/google/android/datatransport/runtime/backends/m;
+    .annotation build Landroidx/annotation/p0;
+    .end annotation
+.end method

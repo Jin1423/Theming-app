@@ -1,0 +1,863 @@
+.class public abstract Lcom/google/common/io/j;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/google/common/annotations/c;
+.end annotation
+
+.annotation build Lcom/google/common/annotations/d;
+.end annotation
+
+.annotation runtime Lcom/google/common/io/q;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/common/io/j$a;,
+        Lcom/google/common/io/j$c;,
+        Lcom/google/common/io/j$e;,
+        Lcom/google/common/io/j$b;,
+        Lcom/google/common/io/j$d;
+    }
+.end annotation
+
+
+# direct methods
+.method protected constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static b(Ljava/lang/Iterable;)Lcom/google/common/io/j;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "sources"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Iterable<",
+            "+",
+            "Lcom/google/common/io/j;",
+            ">;)",
+            "Lcom/google/common/io/j;"
+        }
+    .end annotation
+
+    new-instance v0, Lcom/google/common/io/j$c;
+
+    invoke-direct {v0, p0}, Lcom/google/common/io/j$c;-><init>(Ljava/lang/Iterable;)V
+
+    return-object v0
+.end method
+
+.method public static c(Ljava/util/Iterator;)Lcom/google/common/io/j;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "sources"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Iterator<",
+            "+",
+            "Lcom/google/common/io/j;",
+            ">;)",
+            "Lcom/google/common/io/j;"
+        }
+    .end annotation
+
+    invoke-static {p0}, Lcom/google/common/collect/ImmutableList;->copyOf(Ljava/util/Iterator;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/google/common/io/j;->b(Ljava/lang/Iterable;)Lcom/google/common/io/j;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static varargs d([Lcom/google/common/io/j;)Lcom/google/common/io/j;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "sources"
+        }
+    .end annotation
+
+    invoke-static {p0}, Lcom/google/common/collect/ImmutableList;->copyOf([Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/google/common/io/j;->b(Ljava/lang/Iterable;)Lcom/google/common/io/j;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private g(Ljava/io/Reader;)J
+    .locals 7
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "reader"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const-wide/16 v0, 0x0
+
+    move-wide v2, v0
+
+    :goto_0
+    const-wide v4, 0x7fffffffffffffffL
+
+    invoke-virtual {p1, v4, v5}, Ljava/io/Reader;->skip(J)J
+
+    move-result-wide v4
+
+    cmp-long v6, v4, v0
+
+    if-eqz v6, :cond_0
+
+    add-long/2addr v2, v4
+
+    goto :goto_0
+
+    :cond_0
+    return-wide v2
+.end method
+
+.method public static h()Lcom/google/common/io/j;
+    .locals 1
+
+    invoke-static {}, Lcom/google/common/io/j$d;->u()Lcom/google/common/io/j$d;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static r(Ljava/lang/CharSequence;)Lcom/google/common/io/j;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "charSequence"
+        }
+    .end annotation
+
+    instance-of v0, p0, Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Lcom/google/common/io/j$e;
+
+    check-cast p0, Ljava/lang/String;
+
+    invoke-direct {v0, p0}, Lcom/google/common/io/j$e;-><init>(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lcom/google/common/io/j$b;
+
+    invoke-direct {v0, p0}, Lcom/google/common/io/j$b;-><init>(Ljava/lang/CharSequence;)V
+
+    :goto_0
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public a(Ljava/nio/charset/Charset;)Lcom/google/common/io/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "charset"
+        }
+    .end annotation
+
+    new-instance v0, Lcom/google/common/io/j$a;
+
+    invoke-direct {v0, p0, p1}, Lcom/google/common/io/j$a;-><init>(Lcom/google/common/io/j;Ljava/nio/charset/Charset;)V
+
+    return-object v0
+.end method
+
+.method public e(Lcom/google/common/io/i;)J
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "sink"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .annotation build Lv5/a;
+    .end annotation
+
+    invoke-static {p1}, Lcom/google/common/base/y;->E(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-virtual {p1}, Lcom/google/common/io/i;->b()Ljava/io/Writer;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/io/Writer;
+
+    invoke-static {v1, p1}, Lcom/google/common/io/k;->b(Ljava/lang/Readable;Ljava/lang/Appendable;)J
+
+    move-result-wide v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-wide v1
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-virtual {v0, p1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object p1
+
+    throw p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception p1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw p1
+.end method
+
+.method public f(Ljava/lang/Appendable;)J
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "appendable"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .annotation build Lv5/a;
+    .end annotation
+
+    invoke-static {p1}, Lcom/google/common/base/y;->E(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-static {v1, p1}, Lcom/google/common/io/k;->b(Ljava/lang/Readable;Ljava/lang/Appendable;)J
+
+    move-result-wide v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-wide v1
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-virtual {v0, p1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object p1
+
+    throw p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception p1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw p1
+.end method
+
+.method public i()Z
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/google/common/io/j;->k()Lcom/google/common/base/Optional;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/base/Optional;->isPresent()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v0}, Lcom/google/common/base/Optional;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v0, v0, v4
+
+    if-nez v0, :cond_0
+
+    move v2, v3
+
+    :cond_0
+    return v2
+
+    :cond_1
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-virtual {v1}, Ljava/io/Reader;->read()I
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/4 v4, -0x1
+
+    if-ne v1, v4, :cond_2
+
+    move v2, v3
+
+    :cond_2
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return v2
+
+    :catchall_0
+    move-exception v1
+
+    :try_start_1
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object v1
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw v1
+.end method
+
+.method public j()J
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/google/common/io/j;->k()Lcom/google/common/base/Optional;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/base/Optional;->isPresent()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Lcom/google/common/base/Optional;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_0
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-direct {p0, v1}, Lcom/google/common/io/j;->g(Ljava/io/Reader;)J
+
+    move-result-wide v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-wide v1
+
+    :catchall_0
+    move-exception v1
+
+    :try_start_1
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object v1
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw v1
+.end method
+
+.method public k()Lcom/google/common/base/Optional;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/common/base/Optional<",
+            "Ljava/lang/Long;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-static {}, Lcom/google/common/base/Optional;->absent()Lcom/google/common/base/Optional;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public l()Ljava/io/BufferedReader;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v0
+
+    instance-of v1, v0, Ljava/io/BufferedReader;
+
+    if-eqz v1, :cond_0
+
+    check-cast v0, Ljava/io/BufferedReader;
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v1, Ljava/io/BufferedReader;
+
+    invoke-direct {v1, v0}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
+
+    move-object v0, v1
+
+    :goto_0
+    return-object v0
+.end method
+
+.method public abstract m()Ljava/io/Reader;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method
+
+.method public n()Ljava/lang/String;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-static {v1}, Lcom/google/common/io/k;->k(Ljava/lang/Readable;)Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    :try_start_1
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object v1
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw v1
+.end method
+
+.method public o()Ljava/lang/String;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->l()Ljava/io/BufferedReader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/BufferedReader;
+
+    invoke-virtual {v1}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    :try_start_1
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object v1
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw v1
+.end method
+
+.method public p()Lcom/google/common/collect/ImmutableList;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/common/collect/ImmutableList<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->l()Ljava/io/BufferedReader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/BufferedReader;
+
+    invoke-static {}, Lcom/google/common/collect/Lists;->q()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    :goto_0
+    invoke-virtual {v1}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_0
+
+    invoke-interface {v2, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v1
+
+    goto :goto_1
+
+    :cond_0
+    invoke-static {v2}, Lcom/google/common/collect/ImmutableList;->copyOf(Ljava/util/Collection;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-object v1
+
+    :goto_1
+    :try_start_1
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object v1
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw v1
+.end method
+
+.method public q(Lcom/google/common/io/w;)Ljava/lang/Object;
+    .locals 2
+    .annotation runtime Lcom/google/common/io/c0;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "processor"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/google/common/io/w<",
+            "TT;>;)TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .annotation build Lv5/a;
+    .end annotation
+
+    invoke-static {p1}, Lcom/google/common/base/y;->E(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {}, Lcom/google/common/io/n;->b()Lcom/google/common/io/n;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/google/common/io/j;->m()Ljava/io/Reader;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/io/n;->d(Ljava/io/Closeable;)Ljava/io/Closeable;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/Reader;
+
+    invoke-static {v1, p1}, Lcom/google/common/io/k;->h(Ljava/lang/Readable;Lcom/google/common/io/w;)Ljava/lang/Object;
+
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    return-object p1
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-virtual {v0, p1}, Lcom/google/common/io/n;->e(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    move-result-object p1
+
+    throw p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :catchall_1
+    move-exception p1
+
+    invoke-virtual {v0}, Lcom/google/common/io/n;->close()V
+
+    throw p1
+.end method

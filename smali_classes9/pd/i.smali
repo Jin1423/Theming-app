@@ -1,0 +1,44 @@
+.class public interface abstract annotation Lpd/i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Lhe/a0;
+    value = {
+        .enum Lorg/checkerframework/framework/qual/LiteralKind;->NULL:Lorg/checkerframework/framework/qual/LiteralKind;
+    }
+.end annotation
+
+.annotation runtime Lhe/e0;
+    value = {}
+.end annotation
+
+.annotation runtime Lhe/e;
+    types = {
+        Ljava/lang/Void;
+    }
+    value = {
+        .enum Lorg/checkerframework/framework/qual/TypeUseLocation;->LOWER_BOUND:Lorg/checkerframework/framework/qual/TypeUseLocation;
+    }
+.end annotation
+
+.annotation runtime Lhe/h;
+.end annotation
+
+.annotation runtime Lhe/q;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Documented;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Target;
+    value = {}
+.end annotation

@@ -1,0 +1,978 @@
+.class public final Lcom/google/common/cache/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/google/common/annotations/c;
+.end annotation
+
+.annotation runtime Lcom/google/common/cache/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/common/cache/d$m;,
+        Lcom/google/common/cache/d$e;,
+        Lcom/google/common/cache/d$i;,
+        Lcom/google/common/cache/d$j;,
+        Lcom/google/common/cache/d$c;,
+        Lcom/google/common/cache/d$g;,
+        Lcom/google/common/cache/d$n;,
+        Lcom/google/common/cache/d$k;,
+        Lcom/google/common/cache/d$b;,
+        Lcom/google/common/cache/d$o;,
+        Lcom/google/common/cache/d$l;,
+        Lcom/google/common/cache/d$d;,
+        Lcom/google/common/cache/d$h;,
+        Lcom/google/common/cache/d$f;
+    }
+.end annotation
+
+
+# static fields
+.field private static final o:Lcom/google/common/base/b0;
+
+.field private static final p:Lcom/google/common/base/b0;
+
+.field private static final q:Lcom/google/common/collect/ImmutableMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/common/collect/ImmutableMap<",
+            "Ljava/lang/String;",
+            "Lcom/google/common/cache/d$m;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field a:Ljava/lang/Integer;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field b:Ljava/lang/Long;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field c:Ljava/lang/Long;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field d:Ljava/lang/Integer;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field e:Lcom/google/common/cache/LocalCache$Strength;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field f:Lcom/google/common/cache/LocalCache$Strength;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field g:Ljava/lang/Boolean;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field h:J
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+.end field
+
+.field i:Ljava/util/concurrent/TimeUnit;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field j:J
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+.end field
+
+.field k:Ljava/util/concurrent/TimeUnit;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field l:J
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+.end field
+
+.field m:Ljava/util/concurrent/TimeUnit;
+    .annotation build Lcom/google/common/annotations/e;
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+.end field
+
+.field private final n:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    const/16 v0, 0x2c
+
+    invoke-static {v0}, Lcom/google/common/base/b0;->h(C)Lcom/google/common/base/b0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/base/b0;->q()Lcom/google/common/base/b0;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/common/cache/d;->o:Lcom/google/common/base/b0;
+
+    const/16 v0, 0x3d
+
+    invoke-static {v0}, Lcom/google/common/base/b0;->h(C)Lcom/google/common/base/b0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/base/b0;->q()Lcom/google/common/base/b0;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/common/cache/d;->p:Lcom/google/common/base/b0;
+
+    invoke-static {}, Lcom/google/common/collect/ImmutableMap;->builder()Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$e;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$e;-><init>()V
+
+    const-string v2, "initialCapacity"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$i;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$i;-><init>()V
+
+    const-string v2, "maximumSize"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$j;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$j;-><init>()V
+
+    const-string v2, "maximumWeight"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$c;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$c;-><init>()V
+
+    const-string v2, "concurrencyLevel"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$g;
+
+    sget-object v2, Lcom/google/common/cache/LocalCache$Strength;->WEAK:Lcom/google/common/cache/LocalCache$Strength;
+
+    invoke-direct {v1, v2}, Lcom/google/common/cache/d$g;-><init>(Lcom/google/common/cache/LocalCache$Strength;)V
+
+    const-string v3, "weakKeys"
+
+    invoke-virtual {v0, v3, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$n;
+
+    sget-object v3, Lcom/google/common/cache/LocalCache$Strength;->SOFT:Lcom/google/common/cache/LocalCache$Strength;
+
+    invoke-direct {v1, v3}, Lcom/google/common/cache/d$n;-><init>(Lcom/google/common/cache/LocalCache$Strength;)V
+
+    const-string v3, "softValues"
+
+    invoke-virtual {v0, v3, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$n;
+
+    invoke-direct {v1, v2}, Lcom/google/common/cache/d$n;-><init>(Lcom/google/common/cache/LocalCache$Strength;)V
+
+    const-string v2, "weakValues"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$k;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$k;-><init>()V
+
+    const-string v2, "recordStats"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$b;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$b;-><init>()V
+
+    const-string v2, "expireAfterAccess"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$o;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$o;-><init>()V
+
+    const-string v2, "expireAfterWrite"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$l;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$l;-><init>()V
+
+    const-string v2, "refreshAfterWrite"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/google/common/cache/d$l;
+
+    invoke-direct {v1}, Lcom/google/common/cache/d$l;-><init>()V
+
+    const-string v2, "refreshInterval"
+
+    invoke-virtual {v0, v2, v1}, Lcom/google/common/collect/ImmutableMap$b;->i(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$b;->d()Lcom/google/common/collect/ImmutableMap;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/common/cache/d;->q:Lcom/google/common/collect/ImmutableMap;
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "specification"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/common/cache/d;->n:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method static synthetic a(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/cache/d;->d(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static b()Lcom/google/common/cache/d;
+    .locals 1
+
+    const-string v0, "maximumSize=0"
+
+    invoke-static {v0}, Lcom/google/common/cache/d;->e(Ljava/lang/String;)Lcom/google/common/cache/d;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private static c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+    .locals 0
+    .param p2    # Ljava/util/concurrent/TimeUnit;
+        .annotation runtime Lga/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "duration",
+            "unit"
+        }
+    .end annotation
+
+    .annotation runtime Lga/a;
+    .end annotation
+
+    if-nez p2, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p2, p0, p1}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+
+    move-result-wide p0
+
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p0
+
+    :goto_0
+    return-object p0
+.end method
+
+.method private static varargs d(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "format",
+            "args"
+        }
+    .end annotation
+
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-static {v0, p0, p1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static e(Ljava/lang/String;)Lcom/google/common/cache/d;
+    .locals 7
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "cacheBuilderSpecification"
+        }
+    .end annotation
+
+    new-instance v0, Lcom/google/common/cache/d;
+
+    invoke-direct {v0, p0}, Lcom/google/common/cache/d;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    sget-object v1, Lcom/google/common/cache/d;->o:Lcom/google/common/base/b0;
+
+    invoke-virtual {v1, p0}, Lcom/google/common/base/b0;->n(Ljava/lang/CharSequence;)Ljava/lang/Iterable;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    sget-object v2, Lcom/google/common/cache/d;->p:Lcom/google/common/base/b0;
+
+    invoke-virtual {v2, v1}, Lcom/google/common/base/b0;->n(Ljava/lang/CharSequence;)Ljava/lang/Iterable;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lcom/google/common/collect/ImmutableList;->copyOf(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    xor-int/2addr v3, v4
+
+    const-string v5, "blank key-value pair"
+
+    invoke-static {v3, v5}, Lcom/google/common/base/y;->e(ZLjava/lang/Object;)V
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    const/4 v5, 0x2
+
+    const/4 v6, 0x0
+
+    if-gt v3, v5, :cond_0
+
+    move v3, v4
+
+    goto :goto_1
+
+    :cond_0
+    move v3, v6
+
+    :goto_1
+    const-string v5, "key-value pair %s with more than one equals sign"
+
+    invoke-static {v3, v5, v1}, Lcom/google/common/base/y;->u(ZLjava/lang/String;Ljava/lang/Object;)V
+
+    invoke-interface {v2, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    sget-object v3, Lcom/google/common/cache/d;->q:Lcom/google/common/collect/ImmutableMap;
+
+    invoke-virtual {v3, v1}, Lcom/google/common/collect/ImmutableMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/google/common/cache/d$m;
+
+    if-eqz v3, :cond_1
+
+    move v6, v4
+
+    :cond_1
+    const-string v5, "unknown key %s"
+
+    invoke-static {v6, v5, v1}, Lcom/google/common/base/y;->u(ZLjava/lang/String;Ljava/lang/Object;)V
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v5
+
+    if-ne v5, v4, :cond_2
+
+    const/4 v2, 0x0
+
+    goto :goto_2
+
+    :cond_2
+    invoke-interface {v2, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    :goto_2
+    invoke-interface {v3, v0, v1, v2}, Lcom/google/common/cache/d$m;->a(Lcom/google/common/cache/d;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_3
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 6
+    .param p1    # Ljava/lang/Object;
+        .annotation runtime Lga/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "obj"
+        }
+    .end annotation
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lcom/google/common/cache/d;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lcom/google/common/cache/d;
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->a:Ljava/lang/Integer;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->a:Ljava/lang/Integer;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->b:Ljava/lang/Long;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->b:Ljava/lang/Long;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->c:Ljava/lang/Long;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->c:Ljava/lang/Long;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->d:Ljava/lang/Integer;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->d:Ljava/lang/Integer;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->e:Lcom/google/common/cache/LocalCache$Strength;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->e:Lcom/google/common/cache/LocalCache$Strength;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->f:Lcom/google/common/cache/LocalCache$Strength;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->f:Lcom/google/common/cache/LocalCache$Strength;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->g:Ljava/lang/Boolean;
+
+    iget-object v3, p1, Lcom/google/common/cache/d;->g:Ljava/lang/Boolean;
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-wide v3, p0, Lcom/google/common/cache/d;->h:J
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->i:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, v1}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v1
+
+    iget-wide v3, p1, Lcom/google/common/cache/d;->h:J
+
+    iget-object v5, p1, Lcom/google/common/cache/d;->i:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, v5}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v3
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-wide v3, p0, Lcom/google/common/cache/d;->j:J
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->k:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, v1}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v1
+
+    iget-wide v3, p1, Lcom/google/common/cache/d;->j:J
+
+    iget-object v5, p1, Lcom/google/common/cache/d;->k:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, v5}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v3
+
+    invoke-static {v1, v3}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-wide v3, p0, Lcom/google/common/cache/d;->l:J
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->m:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, v1}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v1
+
+    iget-wide v3, p1, Lcom/google/common/cache/d;->l:J
+
+    iget-object p1, p1, Lcom/google/common/cache/d;->m:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v3, v4, p1}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object p1
+
+    invoke-static {v1, p1}, Lcom/google/common/base/u;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    move v0, v2
+
+    :goto_0
+    return v0
+.end method
+
+.method f()Lcom/google/common/cache/CacheBuilder;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/common/cache/CacheBuilder<",
+            "Ljava/lang/Object;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-static {}, Lcom/google/common/cache/CacheBuilder;->F()Lcom/google/common/cache/CacheBuilder;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->a:Ljava/lang/Integer;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/cache/CacheBuilder;->z(I)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_0
+    iget-object v1, p0, Lcom/google/common/cache/d;->b:Ljava/lang/Long;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2}, Lcom/google/common/cache/CacheBuilder;->D(J)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_1
+    iget-object v1, p0, Lcom/google/common/cache/d;->c:Ljava/lang/Long;
+
+    if-eqz v1, :cond_2
+
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2}, Lcom/google/common/cache/CacheBuilder;->E(J)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_2
+    iget-object v1, p0, Lcom/google/common/cache/d;->d:Ljava/lang/Integer;
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/cache/CacheBuilder;->e(I)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_3
+    iget-object v1, p0, Lcom/google/common/cache/d;->e:Lcom/google/common/cache/LocalCache$Strength;
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_5
+
+    sget-object v3, Lcom/google/common/cache/d$a;->a:[I
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v1, v3, v1
+
+    if-ne v1, v2, :cond_4
+
+    invoke-virtual {v0}, Lcom/google/common/cache/CacheBuilder;->Q()Lcom/google/common/cache/CacheBuilder;
+
+    goto :goto_0
+
+    :cond_4
+    new-instance v0, Ljava/lang/AssertionError;
+
+    invoke-direct {v0}, Ljava/lang/AssertionError;-><init>()V
+
+    throw v0
+
+    :cond_5
+    :goto_0
+    iget-object v1, p0, Lcom/google/common/cache/d;->f:Lcom/google/common/cache/LocalCache$Strength;
+
+    if-eqz v1, :cond_8
+
+    sget-object v3, Lcom/google/common/cache/d$a;->a:[I
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v1, v3, v1
+
+    if-eq v1, v2, :cond_7
+
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_6
+
+    invoke-virtual {v0}, Lcom/google/common/cache/CacheBuilder;->M()Lcom/google/common/cache/CacheBuilder;
+
+    goto :goto_1
+
+    :cond_6
+    new-instance v0, Ljava/lang/AssertionError;
+
+    invoke-direct {v0}, Ljava/lang/AssertionError;-><init>()V
+
+    throw v0
+
+    :cond_7
+    invoke-virtual {v0}, Lcom/google/common/cache/CacheBuilder;->R()Lcom/google/common/cache/CacheBuilder;
+
+    :cond_8
+    :goto_1
+    iget-object v1, p0, Lcom/google/common/cache/d;->g:Ljava/lang/Boolean;
+
+    if-eqz v1, :cond_9
+
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    invoke-virtual {v0}, Lcom/google/common/cache/CacheBuilder;->G()Lcom/google/common/cache/CacheBuilder;
+
+    :cond_9
+    iget-object v1, p0, Lcom/google/common/cache/d;->i:Ljava/util/concurrent/TimeUnit;
+
+    if-eqz v1, :cond_a
+
+    iget-wide v2, p0, Lcom/google/common/cache/d;->h:J
+
+    invoke-virtual {v0, v2, v3, v1}, Lcom/google/common/cache/CacheBuilder;->h(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_a
+    iget-object v1, p0, Lcom/google/common/cache/d;->k:Ljava/util/concurrent/TimeUnit;
+
+    if-eqz v1, :cond_b
+
+    iget-wide v2, p0, Lcom/google/common/cache/d;->j:J
+
+    invoke-virtual {v0, v2, v3, v1}, Lcom/google/common/cache/CacheBuilder;->f(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_b
+    iget-object v1, p0, Lcom/google/common/cache/d;->m:Ljava/util/concurrent/TimeUnit;
+
+    if-eqz v1, :cond_c
+
+    iget-wide v2, p0, Lcom/google/common/cache/d;->l:J
+
+    invoke-virtual {v0, v2, v3, v1}, Lcom/google/common/cache/CacheBuilder;->H(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
+
+    :cond_c
+    return-object v0
+.end method
+
+.method public g()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/common/cache/d;->n:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 12
+
+    iget-object v0, p0, Lcom/google/common/cache/d;->a:Ljava/lang/Integer;
+
+    iget-object v1, p0, Lcom/google/common/cache/d;->b:Ljava/lang/Long;
+
+    iget-object v2, p0, Lcom/google/common/cache/d;->c:Ljava/lang/Long;
+
+    iget-object v3, p0, Lcom/google/common/cache/d;->d:Ljava/lang/Integer;
+
+    iget-object v4, p0, Lcom/google/common/cache/d;->e:Lcom/google/common/cache/LocalCache$Strength;
+
+    iget-object v5, p0, Lcom/google/common/cache/d;->f:Lcom/google/common/cache/LocalCache$Strength;
+
+    iget-object v6, p0, Lcom/google/common/cache/d;->g:Ljava/lang/Boolean;
+
+    iget-wide v7, p0, Lcom/google/common/cache/d;->h:J
+
+    iget-object v9, p0, Lcom/google/common/cache/d;->i:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v7, v8, v9}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v7
+
+    iget-wide v8, p0, Lcom/google/common/cache/d;->j:J
+
+    iget-object v10, p0, Lcom/google/common/cache/d;->k:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v8, v9, v10}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v8
+
+    iget-wide v9, p0, Lcom/google/common/cache/d;->l:J
+
+    iget-object v11, p0, Lcom/google/common/cache/d;->m:Ljava/util/concurrent/TimeUnit;
+
+    invoke-static {v9, v10, v11}, Lcom/google/common/cache/d;->c(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
+
+    move-result-object v9
+
+    filled-new-array/range {v0 .. v9}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/google/common/base/u;->b([Ljava/lang/Object;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    invoke-static {p0}, Lcom/google/common/base/s;->c(Ljava/lang/Object;)Lcom/google/common/base/s$b;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lcom/google/common/cache/d;->g()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/google/common/base/s$b;->s(Ljava/lang/Object;)Lcom/google/common/base/s$b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/google/common/base/s$b;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

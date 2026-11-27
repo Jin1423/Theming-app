@@ -1,0 +1,59 @@
+.class public final Lcom/google/android/material/shape/m;
+.super Lcom/google/android/material/shape/h;
+.source "SourceFile"
+
+
+# instance fields
+.field private final a:Lcom/google/android/material/shape/h;
+
+.field private final b:F
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/material/shape/h;F)V
+    .locals 0
+    .param p1    # Lcom/google/android/material/shape/h;
+        .annotation build Landroidx/annotation/n0;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Lcom/google/android/material/shape/h;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/material/shape/m;->a:Lcom/google/android/material/shape/h;
+
+    iput p2, p0, Lcom/google/android/material/shape/m;->b:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method a()Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/android/material/shape/m;->a:Lcom/google/android/material/shape/h;
+
+    invoke-virtual {v0}, Lcom/google/android/material/shape/h;->a()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public b(FFFLcom/google/android/material/shape/r;)V
+    .locals 2
+    .param p4    # Lcom/google/android/material/shape/r;
+        .annotation build Landroidx/annotation/n0;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lcom/google/android/material/shape/m;->a:Lcom/google/android/material/shape/h;
+
+    iget v1, p0, Lcom/google/android/material/shape/m;->b:F
+
+    sub-float/2addr p2, v1
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/google/android/material/shape/h;->b(FFFLcom/google/android/material/shape/r;)V
+
+    return-void
+.end method

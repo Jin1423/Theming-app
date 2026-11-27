@@ -1,0 +1,58 @@
+.class public interface abstract Lcom/google/common/base/z;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lcom/google/common/annotations/b;
+.end annotation
+
+.annotation runtime Lcom/google/common/base/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract apply(Ljava/lang/Object;)Z
+    .param p1    # Ljava/lang/Object;
+        .annotation runtime Lcom/google/common/base/v;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "input"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)Z"
+        }
+    .end annotation
+.end method
+
+.method public abstract equals(Ljava/lang/Object;)Z
+    .param p1    # Ljava/lang/Object;
+        .annotation runtime Lga/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "object"
+        }
+    .end annotation
+.end method

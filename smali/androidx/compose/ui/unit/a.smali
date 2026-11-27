@@ -1,0 +1,45 @@
+.class public final Landroidx/compose/ui/unit/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final a(Landroid/content/Context;)Landroidx/compose/ui/unit/d;
+    .locals 1
+    .param p0    # Landroid/content/Context;
+        .annotation build Lie/k;
+        .end annotation
+    .end param
+    .annotation build Lie/k;
+    .end annotation
+
+    const-string v0, "context"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/content/res/Configuration;->fontScale:F
+
+    invoke-static {v0, p0}, Landroidx/compose/ui/unit/f;->a(FF)Landroidx/compose/ui/unit/d;
+
+    move-result-object p0
+
+    return-object p0
+.end method

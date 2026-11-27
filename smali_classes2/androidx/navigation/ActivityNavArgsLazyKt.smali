@@ -1,0 +1,49 @@
+.class public final Landroidx/navigation/ActivityNavArgsLazyKt;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final synthetic a(Landroid/app/Activity;)Landroidx/navigation/m;
+    .locals 3
+    .annotation build Landroidx/annotation/k0;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<Args::",
+            "Landroidx/navigation/l;",
+            ">(",
+            "Landroid/app/Activity;",
+            ")",
+            "Landroidx/navigation/m<",
+            "TArgs;>;"
+        }
+    .end annotation
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Landroidx/navigation/m;
+
+    const/4 v1, 0x4
+
+    const-string v2, "Args"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/f0;->y(ILjava/lang/String;)V
+
+    const-class v1, Landroidx/navigation/l;
+
+    invoke-static {v1}, Lkotlin/jvm/internal/n0;->d(Ljava/lang/Class;)Lkotlin/reflect/d;
+
+    move-result-object v1
+
+    new-instance v2, Landroidx/navigation/ActivityNavArgsLazyKt$navArgs$1;
+
+    invoke-direct {v2, p0}, Landroidx/navigation/ActivityNavArgsLazyKt$navArgs$1;-><init>(Landroid/app/Activity;)V
+
+    invoke-direct {v0, v1, v2}, Landroidx/navigation/m;-><init>(Lkotlin/reflect/d;Lsa/a;)V
+
+    return-object v0
+.end method

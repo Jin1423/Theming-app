@@ -1,0 +1,58 @@
+.class Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY$5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/bytedance/sdk/openadsdk/core/Hx/Hx$LLY;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;->LLY(Lcom/bytedance/sdk/openadsdk/core/nativeexpress/NativeExpressView;Lcom/bytedance/sdk/openadsdk/core/model/tIP;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic LLY:Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;
+
+
+# direct methods
+.method constructor <init>(Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY$5;->LLY:Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public LLY(Landroid/view/View;I)V
+    .locals 0
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY$5;->LLY:Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;->CP(Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;)Lcom/bytedance/sdk/openadsdk/api/banner/PAGBannerAdWrapperListener;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY$5;->LLY:Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;->CP(Lcom/bytedance/sdk/openadsdk/core/bannerexpress/LLY;)Lcom/bytedance/sdk/openadsdk/api/banner/PAGBannerAdWrapperListener;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Lcom/bytedance/sdk/openadsdk/api/PAGAdWrapperListener;->onAdClicked()V
+
+    :cond_0
+    return-void
+.end method

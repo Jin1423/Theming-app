@@ -1,0 +1,206 @@
+.class Lmiuix/appcompat/widget/dialoganim/d$h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/animation/Animator$AnimatorListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmiuix/appcompat/widget/dialoganim/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = "h"
+.end annotation
+
+
+# instance fields
+.field a:Ljava/lang/ref/WeakReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ref/WeakReference<",
+            "Lmiuix/appcompat/widget/b$a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field b:Ljava/lang/ref/WeakReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ref/WeakReference<",
+            "Landroid/view/View;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field c:I
+
+.field final synthetic d:Lmiuix/appcompat/widget/dialoganim/d;
+
+
+# direct methods
+.method constructor <init>(Lmiuix/appcompat/widget/dialoganim/d;Landroid/view/View;Lmiuix/appcompat/widget/b$a;)V
+    .locals 0
+
+    iput-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->d:Lmiuix/appcompat/widget/dialoganim/d;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance p1, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {p1, p3}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->a:Ljava/lang/ref/WeakReference;
+
+    new-instance p1, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {p1, p2}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-static {}, Lmiuix/core/util/q;->c()I
+
+    move-result p1
+
+    iput p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->c:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
+
+    iget-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    :cond_0
+    iget-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->a:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lmiuix/appcompat/widget/b$a;
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {p1}, Lmiuix/appcompat/widget/b$a;->end()V
+
+    goto :goto_0
+
+    :cond_1
+    const-string p1, "PhoneDialogAnim"
+
+    const-string v0, "onCancel mOnDismiss get null"
+
+    invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :goto_0
+    const-string p1, "MIUIX_Widget_Animation"
+
+    iget v0, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->c:I
+
+    invoke-static {p1, v0}, Lmiuix/core/util/q;->b(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
+
+    iget-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    :cond_0
+    iget-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->a:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lmiuix/appcompat/widget/b$a;
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {p1}, Lmiuix/appcompat/widget/b$a;->end()V
+
+    goto :goto_0
+
+    :cond_1
+    const-string p1, "PhoneDialogAnim"
+
+    const-string v0, "onComplete mOnDismiss get null"
+
+    invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :goto_0
+    const-string p1, "MIUIX_Widget_Animation"
+
+    iget v0, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->c:I
+
+    invoke-static {p1, v0}, Lmiuix/core/util/q;->b(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public onAnimationRepeat(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onAnimationStart(Landroid/animation/Animator;)V
+    .locals 1
+
+    const-string p1, "MIUIX_Widget_Animation"
+
+    iget v0, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->c:I
+
+    invoke-static {p1, v0}, Lmiuix/core/util/q;->a(Ljava/lang/String;I)V
+
+    iget-object p1, p0, Lmiuix/appcompat/widget/dialoganim/d$h;->b:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    const-string v0, "hide"
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method

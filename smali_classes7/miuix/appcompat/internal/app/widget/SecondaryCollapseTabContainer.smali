@@ -1,0 +1,251 @@
+.class public Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;
+.super Lmiuix/springback/view/SpringBackLayout;
+.source "SourceFile"
+
+# interfaces
+.implements Lmiuix/appcompat/internal/app/widget/a0;
+
+
+# instance fields
+.field private final in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+    .annotation build Landroidx/annotation/n0;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    invoke-direct {p0, p1}, Lmiuix/springback/view/SpringBackLayout;-><init>(Landroid/content/Context;)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->setScrollOrientation(I)V
+
+    new-instance v0, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-direct {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    invoke-virtual {v0}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->getTabContainerHeight()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setContentHeight(I)V
+
+    invoke-virtual {p0, v0}, Lmiuix/springback/view/SpringBackLayout;->setTarget(Landroid/view/View;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public T()V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->T()V
+
+    return-void
+.end method
+
+.method public a(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->a(I)V
+
+    return-void
+.end method
+
+.method public a0(Landroidx/appcompat/app/ActionBar$e;Z)V
+    .locals 1
+    .param p1    # Landroidx/appcompat/app/ActionBar$e;
+        .annotation build Landroidx/annotation/n0;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->a0(Landroidx/appcompat/app/ActionBar$e;Z)V
+
+    return-void
+.end method
+
+.method public b(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->b(I)V
+
+    return-void
+.end method
+
+.method public c0(IFZZ)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->c0(IFZZ)V
+
+    return-void
+.end method
+
+.method public l(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->l(I)V
+
+    return-void
+.end method
+
+.method public m0(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->m0(I)V
+
+    return-void
+.end method
+
+.method protected onLayout(ZIIII)V
+    .locals 0
+
+    invoke-super/range {p0 .. p5}, Lmiuix/springback/view/SpringBackLayout;->onLayout(ZIIII)V
+
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {p1}, Lmiuix/miuixbasewidget/widget/FilterSortView2;->i()Z
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Lmiuix/springback/view/SpringBackLayout;->setSpringBackEnable(Z)V
+
+    return-void
+.end method
+
+.method public setBadgeVisibility(IZ)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setBadgeVisibility(IZ)V
+
+    return-void
+.end method
+
+.method public setParentBlurEnabled(Z)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setParentBlurEnabled(Z)V
+
+    return-void
+.end method
+
+.method public setTabBadgeDisappearOnClick(IZ)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setTabBadgeDisappearOnClick(IZ)V
+
+    return-void
+.end method
+
+.method public setTabIconWithPosition(IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .locals 7
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    move v1, p1
+
+    move v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setTabIconWithPosition(IILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method
+
+.method public setTabSelected(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setTabSelected(I)V
+
+    return-void
+.end method
+
+.method public setTextAppearance(II)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setTextAppearance(II)V
+
+    return-void
+.end method
+
+.method public setTextAppearance(III)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2, p3}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->setTextAppearance(III)V
+
+    return-void
+.end method
+
+.method public w0(Landroidx/appcompat/app/ActionBar$e;IZ)V
+    .locals 1
+    .param p1    # Landroidx/appcompat/app/ActionBar$e;
+        .annotation build Landroidx/annotation/n0;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1, p2, p3}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->w0(Landroidx/appcompat/app/ActionBar$e;IZ)V
+
+    return-void
+.end method
+
+.method public x0()Landroid/view/ViewGroup;
+    .locals 0
+    .annotation build Landroidx/annotation/n0;
+    .end annotation
+
+    return-object p0
+.end method
+
+.method public y(I)V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SecondaryCollapseTabContainer;->in:Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;
+
+    invoke-virtual {v0, p1}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView;->y(I)V
+
+    return-void
+.end method

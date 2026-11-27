@@ -1,0 +1,80 @@
+.class final Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment$mCommonViewModel$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lsa/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lsa/a<",
+        "Lcom/android/thememanager/theme/main/home/viewmodel/ResourceCommonViewModel;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment$mCommonViewModel$2;->this$0:Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Lcom/android/thememanager/theme/main/home/viewmodel/ResourceCommonViewModel;
+    .locals 3
+
+    const/16 v0, 0x33ef
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    .line 1
+    iget-object v1, p0, Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment$mCommonViewModel$2;->this$0:Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;
+
+    const-class v2, Lcom/android/thememanager/theme/main/home/viewmodel/ResourceCommonViewModel;
+
+    invoke-static {v1, v2}, Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;->a2(Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment;Ljava/lang/Class;)Landroidx/lifecycle/d1;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/android/thememanager/theme/main/home/viewmodel/ResourceCommonViewModel;
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 2
+    invoke-virtual {p0}, Lcom/android/thememanager/theme/main/home/channel/ResourceFontFragment$mCommonViewModel$2;->invoke()Lcom/android/thememanager/theme/main/home/viewmodel/ResourceCommonViewModel;
+
+    move-result-object v0
+
+    return-object v0
+.end method

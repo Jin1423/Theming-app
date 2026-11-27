@@ -1,0 +1,356 @@
+.class public final Lcom/android/thememanager/model/AiParams;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private dynamic:I
+
+.field private final file:Landroid/graphics/Bitmap;
+    .annotation build Lie/k;
+    .end annotation
+.end field
+
+.field private imgStyle:Ljava/lang/String;
+    .annotation build Lie/k;
+    .end annotation
+.end field
+
+.field private final refresh:Z
+
+
+# direct methods
+.method public constructor <init>(Landroid/graphics/Bitmap;Z)V
+    .locals 1
+    .param p1    # Landroid/graphics/Bitmap;
+        .annotation build Lie/k;
+        .end annotation
+    .end param
+
+    const-string v0, "file"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    iput-boolean p2, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    const-string p1, ""
+
+    iput-object p1, p0, Lcom/android/thememanager/model/AiParams;->imgStyle:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static synthetic copy$default(Lcom/android/thememanager/model/AiParams;Landroid/graphics/Bitmap;ZILjava/lang/Object;)Lcom/android/thememanager/model/AiParams;
+    .locals 0
+
+    and-int/lit8 p4, p3, 0x1
+
+    if-eqz p4, :cond_0
+
+    iget-object p1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    :cond_0
+    and-int/lit8 p3, p3, 0x2
+
+    if-eqz p3, :cond_1
+
+    iget-boolean p2, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    :cond_1
+    invoke-virtual {p0, p1, p2}, Lcom/android/thememanager/model/AiParams;->copy(Landroid/graphics/Bitmap;Z)Lcom/android/thememanager/model/AiParams;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final component1()Landroid/graphics/Bitmap;
+    .locals 2
+    .annotation build Lie/k;
+    .end annotation
+
+    const/16 v0, 0x2fe0
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-object v1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method
+
+.method public final component2()Z
+    .locals 2
+
+    const/16 v0, 0x2fe1
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-boolean v1, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v1
+.end method
+
+.method public final copy(Landroid/graphics/Bitmap;Z)Lcom/android/thememanager/model/AiParams;
+    .locals 2
+    .param p1    # Landroid/graphics/Bitmap;
+        .annotation build Lie/k;
+        .end annotation
+    .end param
+    .annotation build Lie/k;
+    .end annotation
+
+    const/16 v0, 0x2fe2
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    const-string v1, "file"
+
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v1, Lcom/android/thememanager/model/AiParams;
+
+    invoke-direct {v1, p1, p2}, Lcom/android/thememanager/model/AiParams;-><init>(Landroid/graphics/Bitmap;Z)V
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 5
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lie/l;
+        .end annotation
+    .end param
+
+    const/16 v0, 0x2fe5
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    const/4 v1, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v1
+
+    :cond_0
+    instance-of v2, p1, Lcom/android/thememanager/model/AiParams;
+
+    const/4 v3, 0x0
+
+    if-nez v2, :cond_1
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v3
+
+    :cond_1
+    check-cast p1, Lcom/android/thememanager/model/AiParams;
+
+    iget-object v2, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    iget-object v4, p1, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    invoke-static {v2, v4}, Lkotlin/jvm/internal/f0;->g(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v3
+
+    :cond_2
+    iget-boolean v2, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    iget-boolean p1, p1, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    if-eq v2, p1, :cond_3
+
+    return v3
+
+    :cond_3
+    return v1
+.end method
+
+.method public final getDynamic()I
+    .locals 2
+
+    const/16 v0, 0x2fde
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget v1, p0, Lcom/android/thememanager/model/AiParams;->dynamic:I
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v1
+.end method
+
+.method public final getFile()Landroid/graphics/Bitmap;
+    .locals 2
+    .annotation build Lie/k;
+    .end annotation
+
+    const/16 v0, 0x2fda
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-object v1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method
+
+.method public final getImgStyle()Ljava/lang/String;
+    .locals 2
+    .annotation build Lie/k;
+    .end annotation
+
+    const/16 v0, 0x2fdc
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-object v1, p0, Lcom/android/thememanager/model/AiParams;->imgStyle:Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method
+
+.method public final getRefresh()Z
+    .locals 2
+
+    const/16 v0, 0x2fdb
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-boolean v1, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v1
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    const/16 v0, 0x2fe4
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-object v1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-boolean v2, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    if-eqz v2, :cond_0
+
+    const/4 v2, 0x1
+
+    :cond_0
+    add-int/2addr v1, v2
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return v1
+.end method
+
+.method public final setDynamic(I)V
+    .locals 1
+
+    const/16 v0, 0x2fdf
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iput p1, p0, Lcom/android/thememanager/model/AiParams;->dynamic:I
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-void
+.end method
+
+.method public final setImgStyle(Ljava/lang/String;)V
+    .locals 2
+    .param p1    # Ljava/lang/String;
+        .annotation build Lie/k;
+        .end annotation
+    .end param
+
+    const/16 v0, 0x2fdd
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    const-string v1, "<set-?>"
+
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/android/thememanager/model/AiParams;->imgStyle:Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 5
+    .annotation build Lie/k;
+    .end annotation
+
+    const/16 v0, 0x2fe3
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->i(I)V
+
+    iget-object v1, p0, Lcom/android/thememanager/model/AiParams;->file:Landroid/graphics/Bitmap;
+
+    iget-boolean v2, p0, Lcom/android/thememanager/model/AiParams;->refresh:Z
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "AiParams(file="
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", refresh="
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0}, Lcom/miui/miapm/block/core/MethodRecorder;->o(I)V
+
+    return-object v1
+.end method

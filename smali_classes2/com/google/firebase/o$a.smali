@@ -1,0 +1,116 @@
+.class public final Lcom/google/firebase/o$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/firebase/components/k;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/google/firebase/o;->b()Lcom/google/firebase/components/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lcom/google/firebase/components/k;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nFirebase.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Firebase.kt\ncom/google/firebase/FirebaseKt$coroutineDispatcher$1\n*L\n1#1,82:1\n*E\n"
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/t0;
+    value = {
+        "SMAP\nFirebase.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Firebase.kt\ncom/google/firebase/FirebaseKt$coroutineDispatcher$1\n*L\n1#1,82:1\n*E\n"
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/google/firebase/o$a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/firebase/o$a<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/google/firebase/o$a;
+
+    invoke-direct {v0}, Lcom/google/firebase/o$a;-><init>()V
+
+    sput-object v0, Lcom/google/firebase/o$a;->a:Lcom/google/firebase/o$a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a(Lcom/google/firebase/components/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lcom/google/firebase/o$a;->b(Lcom/google/firebase/components/h;)Lkotlinx/coroutines/CoroutineDispatcher;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final b(Lcom/google/firebase/components/h;)Lkotlinx/coroutines/CoroutineDispatcher;
+    .locals 2
+
+    const/4 v0, 0x4
+
+    const-string v1, "T"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/f0;->y(ILjava/lang/String;)V
+
+    const-class v0, Ljava/lang/annotation/Annotation;
+
+    const-class v1, Ljava/util/concurrent/Executor;
+
+    invoke-static {v0, v1}, Lcom/google/firebase/components/f0;->a(Ljava/lang/Class;Ljava/lang/Class;)Lcom/google/firebase/components/f0;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Lcom/google/firebase/components/h;->g(Lcom/google/firebase/components/f0;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v0, "c.get(Qualified.qualifie\u2026a, Executor::class.java))"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/f0;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Ljava/util/concurrent/Executor;
+
+    invoke-static {p1}, Lkotlinx/coroutines/r1;->c(Ljava/util/concurrent/Executor;)Lkotlinx/coroutines/CoroutineDispatcher;
+
+    move-result-object p1
+
+    return-object p1
+.end method

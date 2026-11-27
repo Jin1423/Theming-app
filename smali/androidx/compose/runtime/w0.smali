@@ -1,0 +1,61 @@
+.class public final Landroidx/compose/runtime/w0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/n;
+    parameters = 0x0
+.end annotation
+
+.annotation runtime Landroidx/compose/runtime/n0;
+.end annotation
+
+
+# static fields
+.field public static final b:I = 0x8
+
+
+# instance fields
+.field private final a:Landroidx/compose/runtime/u1;
+    .annotation build Lie/k;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroidx/compose/runtime/u1;)V
+    .locals 1
+    .param p1    # Landroidx/compose/runtime/u1;
+        .annotation build Lie/k;
+        .end annotation
+    .end param
+
+    const-string v0, "slotTable"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/f0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/compose/runtime/w0;->a:Landroidx/compose/runtime/u1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Landroidx/compose/runtime/u1;
+    .locals 1
+    .annotation build Lie/k;
+    .end annotation
+
+    iget-object v0, p0, Landroidx/compose/runtime/w0;->a:Landroidx/compose/runtime/u1;
+
+    return-object v0
+.end method

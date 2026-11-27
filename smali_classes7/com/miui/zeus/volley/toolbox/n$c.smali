@@ -1,0 +1,51 @@
+.class Lcom/miui/zeus/volley/toolbox/n$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/miui/zeus/volley/k$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/miui/zeus/volley/toolbox/n;->makeImageRequest(Ljava/lang/String;IILandroid/widget/ImageView$ScaleType;Ljava/lang/String;)Lcom/miui/zeus/volley/Request;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ljava/lang/String;
+
+.field final synthetic b:Lcom/miui/zeus/volley/toolbox/n;
+
+
+# direct methods
+.method constructor <init>(Lcom/miui/zeus/volley/toolbox/n;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/miui/zeus/volley/toolbox/n$c;->b:Lcom/miui/zeus/volley/toolbox/n;
+
+    iput-object p2, p0, Lcom/miui/zeus/volley/toolbox/n$c;->a:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onErrorResponse(Lcom/miui/zeus/volley/VolleyError;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/miui/zeus/volley/toolbox/n$c;->b:Lcom/miui/zeus/volley/toolbox/n;
+
+    iget-object v1, p0, Lcom/miui/zeus/volley/toolbox/n$c;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, p1}, Lcom/miui/zeus/volley/toolbox/n;->onGetImageError(Ljava/lang/String;Lcom/miui/zeus/volley/VolleyError;)V
+
+    return-void
+.end method

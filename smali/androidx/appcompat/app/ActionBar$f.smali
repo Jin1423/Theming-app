@@ -1,0 +1,28 @@
+.class public interface abstract Landroidx/appcompat/app/ActionBar$f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/appcompat/app/ActionBar;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "f"
+.end annotation
+
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# virtual methods
+.method public abstract f(Landroidx/appcompat/app/ActionBar$e;Landroidx/fragment/app/n0;)V
+.end method
+
+.method public abstract o(Landroidx/appcompat/app/ActionBar$e;Landroidx/fragment/app/n0;)V
+.end method
+
+.method public abstract t(Landroidx/appcompat/app/ActionBar$e;Landroidx/fragment/app/n0;)V
+.end method

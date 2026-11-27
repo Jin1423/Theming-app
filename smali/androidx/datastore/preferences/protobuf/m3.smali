@@ -1,0 +1,14 @@
+.class public interface abstract Landroidx/datastore/preferences/protobuf/m3;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/datastore/preferences/protobuf/a2;
+
+
+# virtual methods
+.method public abstract i()I
+.end method
+
+.method public abstract o()J
+.end method
